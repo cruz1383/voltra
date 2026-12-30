@@ -1,5 +1,15 @@
 # Printable design trials
 
+## VOLTRA 1 connector cover — V6 one-piece TPU prototype
+
+[Printable STL](BootV6.stl) · [CAD comparison](RimV6.png) · [ZIP with STL, preview, Python generator and scan profile](TPU-V6.zip)
+
+V6 supersedes V1–V5 of this connector cover. The preview shows the superseded V5 oval on the left and V6 in the center and right. The two rounded side bumps span 34 mm across the opening. The perpendicular opening measures 28 mm.
+
+The mesh passed paired-edge and winding checks. Opposite opening radii match within 0.001 mm. Running BootV6.py beside V4profile.txt from the ZIP reproduced the STL byte for byte.
+
+Use millimeters and 100% scale. TPU 95A is the intended material. Printing, stretch during installation, retention and cable clearance remain untested. This cover carries no load. Check fit unloaded and remove it if it shifts or interferes with the cable, clip or retraction.
+
 ## Hisense EN2A27 battery cover — V11 pocket and end-support CAD review
 
 Review the [rear pocket and end supports](Hisense_EN2A27_V11_Pocket_End_Supports_Detail.png) and [whole cover CAD views](Hisense_EN2A27_V11_Full_CAD_Review.png). The [CAD review package](Hisense_EN2A27_V11_Pocket_End_Supports_CAD_Review_Package.zip) contains the [STEP model](Hisense_EN2A27_V11_Pocket_Gussets_CAD_REVIEW.step), review images, notes and checks. **No STL or machine instructions are included.**
