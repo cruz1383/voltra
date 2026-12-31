@@ -1,6 +1,10 @@
 # Printable design trials
 
-## VOLTRA 1 smooth covers — S1 CAD review
+## VOLTRA 1 smooth covers — S1 approved design and STL exports
+
+[TPU sleeve STL](Smooth-S1-V9A.stl) · [Rigid shell plate STL including both halves and knurled collar](Smooth-S1-L33-Plate.stl)
+
+Print at 100% in mm as oriented, wide openings down and collar flat. STL readback verified one closed component for TPU and three for the rigid plate, with consistent winding and no open edges. Check the sliced threads and ramps before printing.
 
 [Side-by-side renders](Smooth-S1.jpg) · [Smooth V9A sleeve STEP](Smooth-V9A.step) · [Smooth L3.3 shell and collar STEP](Smooth-L33.step) · [Both STEP and FreeCAD files](Smooth-S1-CAD.zip)
 
@@ -13,7 +17,7 @@ These are optional smooth-body variants. The spiral versions remain unchanged. T
 
 Both STEP files reopened as valid solids. The seated rigid halves and collar showed no mesh intersections with the scanned connector. The flexible sleeve uses the snug V9A profile. The supplied CAD contains the cover parts only. The reference scan in the preview has small surface gaps. The FreeCAD documents contain boundary-representation solids without a feature history.
 
-**For visual and dimensional review only.** These smooth variants have not been printed. Fit, overhangs, thread engagement, cable movement and retention require validation before use. No STL files are included.
+**First print trials.** These smooth variants have not been printed. Fit, overhangs, thread engagement, cable movement and retention require validation before use. The CAD archive remains CAD only.
 
 
 ## VOLTRA 1 L3.3 — support-free geometry, fit prototype
