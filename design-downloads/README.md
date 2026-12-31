@@ -1,5 +1,11 @@
 # Printable design trials
 
+## VOLTRA 1 left skull cover — V25 full screen frame
+
+[Print STL](Voltra-Left-Skull-V25-Full-Frame.stl) · [V24 and V25 comparison](V25-Button.png)
+
+Based on the supplied V24 STL. A 4.5 mm wide strip follows the screen edge across the old notch, leaving a separate power button opening. Retains the V24 print orientation and scale in mm. V24 remains the open-notch alternative. STL readback returned one closed manifold solid with 240,452 triangles. Physical button access and indicator visibility remain untested. Check that the frame clears the button before use.
+
 ## VOLTRA 1 smooth locking shell — S3 four-piece option
 
 [Download both halves and both locking collars on one plate](Smooth-S3-L33-Four-Piece.stl)
