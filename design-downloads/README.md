@@ -1,6 +1,18 @@
 # Printable design trials
 
-## VOLTRA 1 connector cover — V7 support-free TPU prototype
+## VOLTRA 1 connector cover — V8 extended open sleeve
+
+[Print STL](BootV8.stl) · [V6 and V8 comparison](RimV8.png) · [ZIP with Python generator, scan profile and checks](TPU-V8.zip)
+
+V8 supersedes V6 and V7 for the wide-end-down print. The preview shows V6 on the left, V8 in the center and angled V8 on the right. The V6 grip and twin side bumps continue into a rounded rim. Height increases from 33.4 to 38.6 mm. The narrowest cable opening measures 23.4 × 18 mm instead of 34 × 28 mm.
+
+**Print as supplied with the large round carabiner opening on the bed and the smaller shaped opening up.** Start with TPU 95A, 100% scale in mm, 0.16 mm layers, four walls and supports off. Inspect the inner taper in your slicer.
+
+Paired edges and orientation passed. The maximum downward overhang above the bed is 44.1° from vertical against a chosen 45° target. Sections sampled at 0.16 mm intervals show one continuous ring and at most 0.156 mm of unsupported radial advance per step. These geometric checks do not establish a printer-specific maximum. V8 has not been physically tested.
+
+Check that the detached cable end passes through before fitting. Follow the manufacturer's connector instructions. Verify seating, cable movement at all angles and retraction unloaded. Remove if the sleeve rubs, shifts or obstructs the connector. The sleeve carries no load.
+
+## VOLTRA 1 connector cover — V7 cable-end-down prototype (superseded by V8)
 
 [STL](BootV7.stl) · [Comparison](RimV7.png) · [ZIP with generator and scan profile](TPU-V7.zip)
 
