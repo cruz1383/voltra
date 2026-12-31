@@ -1,5 +1,27 @@
 # Printable design trials
 
+## VOLTRA 1 L3.1 — threaded shell, first fit print
+
+[All three parts on one plate](L31-Plate.stl) · [Separate STLs, CAD and notes](Voltra-L31.zip) · [Revised assembly](L31-preview.png) · [Key pocket cross-section](L31-section.png)
+
+L3.1 supersedes the L3 review CAD for printing. The original key pockets opened through the outer spiral. The paired keys now sit 0.5 mm farther out, are shorter and have matching blind pockets behind reinforced seam areas. Sampled outer backing measures 1.25–1.39 mm. Use the new halves together. L2 is a separate concept. V9A remains the selected TPU sleeve.
+
+### First print
+
+Use either the plate STL or one each of L31-Tongue.stl, L31-Recess.stl and L31-Knurl.stl from the ZIP. The individual STL coordinates share the assembly origin. Import as separate objects and arrange them before slicing. Units are mm. Print at 100% with no mirroring. The half shells stand on the threaded end and the collar lies flat. The combined plate footprint is about 114 × 58 mm before brim.
+
+Suggested starting point for rigid parts is PETG, 0.4 mm nozzle, 0.16 mm layers, four walls and a brim on the shells. Check preview for support under the shoulder above the external thread and projecting alignment keys. Paint local support as needed and keep it clear of the threads and blind pockets. Inspect bridging over the pocket roofs and first-layer expansion at the thread starts. The TPU sleeve's support-free settings have not been validated for this design.
+
+Dry-fit off the machine first. Check that both keys seat fully, the seam closes, and the collar turns by hand without binding or spreading the halves. The single-start right-hand thread has 3.2 mm pitch and nominal 0.36 mm radial clearance along the full profile. Do not force a tight thread. The intended fitting sequence is to bring the two shells together around the unloaded connector, then pass the collar over the bare eye and thread it onto both halves. No factory connector disassembly is intended.
+
+### Verification and limits
+
+The three individual STL meshes are each connected, watertight and consistently wound with no detected self-intersections. The plate contains the same three meshes separated by translation. The STEP reopens as three valid solids. Heights and opening widths sampled from the meshes agree with V9A within 0.01 mm (35.9 mm shell height, 28.7 × 23 mm opening). This is a digital comparison, not manufacturing accuracy.
+
+No intersections with the original scan were detected seated or in sampled motion checks (11 lateral positions and 22 collar positions, with 0.002 mm separation at the seam for collision testing). The reference scan excludes the moving cable and attachments. Mesh sections were sampled every 0.16 mm. These checks do not simulate extrusion, shrinkage, real cable travel, vibration or thread retention.
+
+**Unloaded fit prototype only.** No independent anti-loosening device. Physical retention, clearances and durability are unverified. Do not exercise with the prototype. Check for cable rubbing, clip obstruction, movement or loosening unloaded. Remove it if it interferes. Only the factory connector carries load.
+
 ## VOLTRA 1 rigid shells — L2 and L3 CAD review
 
 [Mechanism close-ups](Details.png) · [Both FreeCAD and STEP assemblies, previews and notes](Voltra-L2-L3-review.zip)
@@ -12,7 +34,7 @@ These two alternatives supersede L1 for design review. V9A remains the selected 
 
 Two 19 mm rails, each with a 1.8 mm neck and 3.4 mm head, run along the seams. To inspect the motion in CAD, hold Rail stationary. Offset Guide 21 mm toward the cable (+Z), bring it in from +Y, then slide it back toward the loop (−Z). The guide half has a relieved loop lip. The blind ends limit travel toward the loop. **There is no reverse lock.** Backsliding remains unresolved. This version is for reviewing alignment and motion only.
 
-### L3 · Interlocking halves with a diamond-knurled collar
+### L3 (superseded by L3.1) · Interlocking halves with a diamond-knurled collar
 
 [Assembled and exploded views](L3.png) · [Three-solid STEP](Voltra-L3.step)
 
