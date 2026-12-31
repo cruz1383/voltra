@@ -1,6 +1,24 @@
 # Printable design trials
 
-## VOLTRA 1 L3.1 — threaded shell, first fit print
+## VOLTRA 1 L3.2 — smoother threaded shell, fit prototype
+
+[Three parts arranged on one plate](L32-Plate.stl) · [Separate STLs and notes](Voltra-L32.zip) · [L3.1 left and L3.2 right](L32-comparison.png) · [L3.2 assembly](L32-preview.png)
+
+L3.2 supersedes L3.1 for print evaluation. Both shells have a rounded transition around the closed alignment pockets and a smoother shoulder. The meshes use regularly spaced samples around the circumference. The 3.2 mm pitch, mating key dimensions and V9A cable opening remain. Use the three L3.2 files together. The earlier STEP files represent earlier versions.
+
+### First print
+
+Use the combined plate OR arrange the three separate STLs as individual objects. The individual files share an assembly origin, so separate them in the slicer. Print at 100% in millimeters. Keep the shells threaded end down and the collar flat. Suggested starting point for rigid PETG is a 0.4 mm nozzle, 0.12–0.16 mm layers, four walls and a brim for the shells. Retain the original mesh resolution when importing. Inspect the sliced outer paths. Check local support under the shoulder and projecting keys. Avoid support trapped in threads or pockets. No machine-specific slicing or physical print was performed.
+
+### Checks and limitations
+
+Each mesh is one closed solid with paired edges and consistent winding. No self-intersections were detected. The longest triangle edge in the sampled spiral region fell from 2.34 mm to 0.45 mm (combined halves, height 12.4–34.4 mm, radius above 21 mm and over 3 mm from the seam plane). This is mesh edge length, not a surface finish tolerance.
+
+The 35.9 mm height and nominal 28.7 × 23 mm opening agree with measured V9A mesh sections within 0.01 mm. Outer pocket backing measured 1.04–1.48 mm at the sampled locations. Mesh checks found no intersections with the original scan at the seated position or during sampled travel (11 lateral positions and 22 collar positions). A 0.002 mm seam separation excluded touching faces. These checks do not cover moving accessories, cable travel, extrusion tolerances or thread security.
+
+Dry-fit the matching halves and collar off the machine first. Check that the seam closes and the collar threads on by hand without binding. Do not force a tight fit. For unloaded fit evaluation only. Keep all load on the factory connector. Remove the prototype if it moves, loosens or interferes with the cable, carabiner or retraction. Retention and durability are untested.
+
+## VOLTRA 1 L3.1 (superseded by L3.2) — threaded shell, first fit print
 
 [All three parts on one plate](L31-Plate.stl) · [Separate STLs, CAD and notes](Voltra-L31.zip) · [Revised assembly](L31-preview.png) · [Key pocket cross-section](L31-section.png)
 
