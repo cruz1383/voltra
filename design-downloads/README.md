@@ -1,6 +1,14 @@
 # Printable design trials
 
-## VOLTRA 1 smooth covers — S1 approved design and STL exports
+## VOLTRA 1 smooth covers — S2 revised meshes
+
+[TPU sleeve](Smooth-S2-V9A.stl) · [Both rigid halves and knurled collar on one plate](Smooth-S2-L33-Plate.stl)
+
+S2 supersedes both S1 STLs. Regular rows sampled from the approved surfaces reduce visible faceting. The collar uses the original L3.3 knurl mesh. Across outward-facing triangles between 16 and 35 mm above the bed and over 4 mm away from the split plane, the longest measured edge dropped from 1.69 to 0.28 mm on TPU and from 3.55 to 0.48 mm on the rigid halves.
+
+STL readback confirmed closed, consistently oriented meshes with no degenerate triangles. TPU has one component and 720,000 triangles. The plate has three components and 907,680 triangles. Heights remain 35.90 and 37.15 mm. Print at 100% in mm as oriented, large ends down, collar flat. Skip mesh simplification. Preview threads and key ramps before printing. Physical fit, finish and support-free printing remain untested on S2. Covers are cosmetic and carry no load.
+
+## VOLTRA 1 smooth covers — S1 CAD reference and superseded STLs
 
 [TPU sleeve STL](Smooth-S1-V9A.stl) · [Rigid shell plate STL including both halves and knurled collar](Smooth-S1-L33-Plate.stl)
 
