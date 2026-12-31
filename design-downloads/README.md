@@ -1,5 +1,19 @@
 # Printable design trials
 
+## VOLTRA 1 two-piece locking shell — L1 CAD review
+
+[Assembled and exploded views](Shell-L1.png) · [Latch section](Latch-L1.png) · [Two-solid STEP](Voltra-L1.step) · [Review ZIP including FreeCAD](Voltra-L1-review.zip)
+
+This is a separate rigid-shell concept. V9A remains the selected one-piece TPU design. The scan shown in ivory is a reference in the rendering. The dark patches on the loop and cable exit are scan gaps. The supplied CAD contains only the two shell halves.
+
+The halves approach from opposite sides of the attached connector. The Tabs half has two outward-flexing arms per seam. Ramped tips catch in four windows on the Sockets half. No screws or separate collar are modeled. The intended material is PETG for initial trials. The 14 spiral grooves, 35.9 mm height and nominal 28.7 × 23 mm cable opening follow V9A. The walls were expanded outward by about 0.76 mm radially to accommodate a rigid fit. The cavity targets about 0.32 mm radial clearance over the sampled housing, with modified lip and shoulder transitions.
+
+In FreeCAD, hide either solid or translate Tabs toward negative Y and Sockets toward positive Y to inspect the joint. These are separate boundary-representation solids without a parametric feature history. The 4.6 mm wide tabs are 1.45 mm thick along the arm. Nominal hook engagement is 0.67 mm. There is no dedicated release button.
+
+The STEP reopens as two valid solids. The seated CAD halves have zero common volume. Triangle intersection checks against the original scan found no hits seated or at outward offsets of 0.5, 2, 5, 10, 16 and 22 mm per half. These discrete checks exclude the moving cable and do not simulate deflection.
+
+**CAD review only.** Snap insertion, retention, removal, fatigue, print tolerances and operating clearances remain untested. No print files or load rating are provided. Keep the factory connector as the sole load path. Check fit and full cable and clip movement unloaded before any use.
+
 ## VOLTRA 1 TPU sleeve — V9 CAD options for review
 
 [Same-scale comparison](V9-CAD.jpg) · [A midpoint mesh](V9A.stl) · [B smaller opening mesh](V9B.stl) · [Both models, preview and editable generator](V9-review.zip)
