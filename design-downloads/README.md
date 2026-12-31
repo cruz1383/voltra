@@ -1,6 +1,24 @@
 # Printable design trials
 
-## VOLTRA 1 L3.2 — smoother threaded shell, fit prototype
+## VOLTRA 1 L3.3 — support-free geometry, fit prototype
+
+[All three parts on one plate](L33-Plate.stl) · [Separate meshes and notes](Voltra-L33.zip) · [Keys and pockets](L33-parts.png) · [Knurl close-up, L3.2 above and L3.3 below](L33-grip.png)
+
+L3.3 supersedes L3.2 for support-free print evaluation. **Use all three L3.3 parts together.** Both thread profiles changed. The male keys now rise along a ramp and the matching pockets have sloped ceilings. A tapered shoulder replaces the previous abrupt ledge. The cable taper is 1.25 mm longer to keep its slope printable. Height is 37.15 mm and the measured opening is approximately 28.69 × 23.02 mm, close to V9A. The new rounded diamond grip uses 864 angular samples instead of 504. The longest measured triangle edge on the outer knurl fell from 0.54 to 0.25 mm.
+
+### Print setup
+
+Choose the plate STL or arrange one each of L33-Tongue, L33-Recess and L33-Knurl independently. The individual STLs share their assembly origin. Use millimeters, 100% scale and the supplied orientation. Keep the half shells upright with the wide threaded ends on the plate and the collar flat, with the original bed face down. Do not mirror or simplify.
+
+Suggested PETG trial with a 0.4 mm nozzle uses 0.16 mm layers, four walls, supports off, optional outer brim for bed adhesion. Preview the sliced key ramps, thread starts and pocket roofs. Remove any first-layer flare before testing. Keep the shells aligned off the machine and try the collar by hand without forcing it. The thread is single-start, right-handed, 3.2 mm pitch with nominal 0.36 mm radial clearance across the full working profile.
+
+### Validation and limits
+
+Each STL is a single closed mesh with consistent winding and no detected self-intersections. Maximum downward surface angles from vertical above the build plate were 43.81° for each half, 42.27° at the alignment features and 41.99° for the ring. Cross sections were sampled at 0.16 mm spacing. Testing used the scan and exported meshes at 11 lateral and 23 collar positions. No intersections were detected, using 0.002 mm separation between seam faces for the motion checks.
+
+These are geometry tests only. No printer-specific slicing or physical print, retention, strength or loosening tests have been performed. The scan omits the moving cable and clipped accessories. Evaluate unloaded only. Remove if the assembly shifts, loosens, binds or impedes cable or clip travel. Never put load on the cover.
+
+## VOLTRA 1 L3.2 (superseded by L3.3) — smoother threaded shell, fit prototype
 
 [Three parts arranged on one plate](L32-Plate.stl) · [Separate STLs and notes](Voltra-L32.zip) · [L3.1 left and L3.2 right](L32-comparison.png) · [L3.2 assembly](L32-preview.png)
 
