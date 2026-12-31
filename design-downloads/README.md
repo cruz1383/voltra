@@ -1,6 +1,12 @@
 # Printable design trials
 
-## VOLTRA 1 left skull cover — V25 full screen frame
+## VOLTRA 1 left skull cover — V26 blended frame
+
+[Download V26 STL](Voltra-Left-Skull-V26-Full-Frame.stl) · [Compare V25 and V26](V26-Button.png)
+
+V26 supersedes V25. The rebuilt 4.5 mm screen rail shares its boundary vertices with the original V24 frame. The button window retains its central clearance with approximately 1.16 mm radii at the two new corners. Print in mm at 100% in the supplied orientation. Verified one closed manifold body with 263,152 triangles and an exact triangle-coordinate match on STL readback. Physical finish, button travel and indicator visibility remain untested.
+
+## VOLTRA 1 left skull cover — V25 full screen frame (superseded by V26)
 
 [Print STL](Voltra-Left-Skull-V25-Full-Frame.stl) · [V24 and V25 comparison](V25-Button.png)
 
