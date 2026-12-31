@@ -1,5 +1,20 @@
 # Printable design trials
 
+## VOLTRA 1 TPU sleeve — V9 CAD options for review
+
+[Same-scale comparison](V9-CAD.jpg) · [A midpoint mesh](V9A.stl) · [B smaller opening mesh](V9B.stl) · [Both models, preview and editable generator](V9-review.zip)
+
+| Option | Cable opening across bumps × perpendicular | Total height | Maximum overhang from vertical |
+|---|---|---|---|
+| A · halfway between V6 and V8 | 28.7 × 23 mm | 35.9 mm | 43.8° |
+| B · V8 opening | 23.4 × 18 mm | 38.6 mm | 44.2° |
+
+Both candidates replace V8's abrupt shoulder transitions with a spline and blend 14 curved grooves into the shoulder. Peak radial relief is 1 mm. V8 remains available as the previous revision pending selection.
+
+Both mesh generators passed edge pairing and winding checks. Cross sections sampled at 0.16 mm intervals showed one ring with less than 0.156 mm radial overhang per step. The target is TPU 95A, 100% scale, wide round opening down, 0.16 mm layers and supports off. Both are unprinted prototypes. Verify surface finish, connector seating and free cable travel unloaded before use. Remove if rubbing or movement occurs. The sleeve carries no load.
+
+Run python BootV9.py alongside V4profile.txt with NumPy and SciPy installed. Run python CheckV9.py V9A.stl or substitute V9B.stl for the second model.
+
 ## VOLTRA 1 connector cover — V8 extended open sleeve
 
 [Print STL](BootV8.stl) · [V6 and V8 comparison](RimV8.png) · [ZIP with Python generator, scan profile and checks](TPU-V8.zip)
