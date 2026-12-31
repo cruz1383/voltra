@@ -1,6 +1,18 @@
 # Printable design trials
 
-## VOLTRA 1 connector cover — V6 one-piece TPU prototype
+## VOLTRA 1 connector cover — V7 support-free TPU prototype
+
+[STL](BootV7.stl) · [Comparison](RimV7.png) · [ZIP with generator and scan profile](TPU-V7.zip)
+
+V7 extends the two rounded side bumps into a flat cable face with a flared 14 mm circular opening. The preview shows V6, V7 and V7 in print orientation from left to right. The shallower retaining lip lets the loop end print last. V6 remains available for the larger opening.
+
+Print as supplied with the flat cable end down and wide loop end up. Start with TPU 95A, 100% scale, 0.16 mm layers, four walls and supports off. Check the first layer for excess material around the opening.
+
+Paired edges and winding passed. The steepest downward face above the bed measures 41.03° from vertical. These are mesh checks only. Slicing, printing, retention and cable travel remain unverified.
+
+The bore is estimated from photos. Check the guide diameter and whether the detached cable end fits through 14 mm before installation. Follow Beyond Power's connector instructions. Keep the factory guide exposed and verify clearance unloaded throughout the range of cable angles. Remove the cover if it rubs, shifts or affects seating or retraction. The cover carries no load.
+
+## VOLTRA 1 connector cover — V6 one-piece TPU prototype (superseded by V7 for increased coverage)
 
 [Printable STL](BootV6.stl) · [CAD comparison](RimV6.png) · [ZIP with STL, preview, Python generator and scan profile](TPU-V6.zip)
 
