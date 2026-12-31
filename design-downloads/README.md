@@ -1,5 +1,29 @@
 # Printable design trials
 
+## VOLTRA 1 rigid shells — L2 and L3 CAD review
+
+[Mechanism close-ups](Details.png) · [Both FreeCAD and STEP assemblies, previews and notes](Voltra-L2-L3-review.zip)
+
+These two alternatives supersede L1 for design review. V9A remains the selected flexible sleeve. Both rigid designs retain the V9A spiral styling and nominal 28.7 × 23 mm cable opening. The ivory reference in the images is the scanned factory connector, excluded from the CAD files. The renders separate parts for visibility.
+
+### L2 · Two-piece sliding dovetail
+
+[Assembled and exploded views](L2.png) · [Two-solid STEP](Voltra-L2.step)
+
+Two 19 mm rails, each with a 1.8 mm neck and 3.4 mm head, run along the seams. To inspect the motion in CAD, hold Rail stationary. Offset Guide 21 mm toward the cable (+Z), bring it in from +Y, then slide it back toward the loop (−Z). The guide half has a relieved loop lip. The blind ends limit travel toward the loop. **There is no reverse lock.** Backsliding remains unresolved. This version is for reviewing alignment and motion only.
+
+### L3 · Interlocking halves with a diamond-knurled collar
+
+[Assembled and exploded views](L3.png) · [Three-solid STEP](Voltra-L3.step)
+
+Two alignment tongues engage recesses near the cable end. A 9.5 mm wide collar passes over the bare factory eye and engages a custom single-start right-hand thread on both halves. The modeled pitch is 3.2 mm with 0.36 mm nominal radial clearance through the full thread profile. The knurl is solid geometry. To inspect removal, move Knurl toward the loop (−Z) by 3.2 mm per −360° rotation about Z. Once clear, move Recess toward +Y and Tongue toward −Y. There is no independent anti-loosening device.
+
+### Validation and limits
+
+Both STEP files reopened as valid assemblies with the stated solid counts. Mesh checks found no intersections at 21 sampled L2 slide positions and 22 L3 collar positions. The guide and recessed half also cleared their respective mating halves and scan at 11 lateral positions each. The checks used 0.002 mm separation at nominally touching seam faces. These discrete tests exclude the moving cable and attached accessories. FreeCAD files contain separate solids without a parametric feature history.
+
+**CAD concepts only.** No print files, physical fit, strength, retention or fatigue testing. Neither design is ready for loaded exercise. The cover must never carry load or obstruct the factory loop, cable or retraction.
+
 ## VOLTRA 1 two-piece locking shell — L1 CAD review
 
 [Assembled and exploded views](Shell-L1.png) · [Latch section](Latch-L1.png) · [Two-solid STEP](Voltra-L1.step) · [Review ZIP including FreeCAD](Voltra-L1-review.zip)
