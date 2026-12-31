@@ -1,5 +1,13 @@
 # Printable design trials
 
+## VOLTRA 1 smooth locking shell — S3 four-piece option
+
+[Download both halves and both locking collars on one plate](Smooth-S3-L33-Four-Piece.stl)
+
+S3 adds a smooth 53.2 mm diameter, 9.5 mm tall collar with the same internal thread as the knurled collar. Install either collar. S2 remains available for printing the three original parts alone. The TPU sleeve is unchanged.
+
+STL readback confirmed four closed, consistently wound components and the original three S2 meshes unchanged. Print at 100% in mm as oriented. Skip simplification if prompted for the 1,353,504 triangles. The smooth collar has not been physically tested. Check engagement by hand off the machine. Cosmetic cover only.
+
 ## VOLTRA 1 smooth covers — S2 revised meshes
 
 [TPU sleeve](Smooth-S2-V9A.stl) · [Both rigid halves and knurled collar on one plate](Smooth-S2-L33-Plate.stl)
