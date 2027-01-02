@@ -1,5 +1,11 @@
 # Printable design trials
 
+## VOLTRA 1 volcano knurl V1 CAD review
+
+[Assembly and collar preview](Volcano-V1.jpg) · [Three-piece STEP assembly](Volcano-V1.step)
+
+Optional collar concept for the smooth L3.3 shell. The two halves and internal thread use the original smooth CAD surfaces. Three staggered rows of 36 recessed diamond peaks wrap around the 9.5 mm collar. The preview shows the same collar twice to expose the thread. The STEP reopened with three valid solids. Physical fit, grip and FDM reproduction of the small recesses have not been tested. This CAD review leaves the S2 and S3 print files current.
+
 ## VOLTRA 1 left skull cover — V26 blended frame
 
 [Download V26 STL](Voltra-Left-Skull-V26-Full-Frame.stl) · [Compare V25 and V26](V26-Button.png)
