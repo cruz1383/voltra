@@ -1,5 +1,13 @@
 # Printable design trials
 
+## VOLTRA 1 Mountain Peak V1 — CAD review
+
+[Same-scale comparison](Mountain-V1.jpg) · [Three-piece assembly STEP](Mountain-V1.step)
+
+Fine camera-lens-style knurl with six staggered rows of 72 solid peaks and smooth edge bands. Approximately 0.47 mm nominal relief on a 9.5 mm wide collar. Spacing and relief are design choices based on the photo. The smooth L3.3 shell halves and female thread surface are unchanged. The lower comparison ring is the earlier Volcano V1 and is excluded from the STEP.
+
+Reopened as three valid CAD solids. Physical grip, printed detail and fit are untested. This review leaves the existing STL options and Volcano V1 available.
+
 ## VOLTRA 1 volcano knurl V1 CAD review
 
 [Assembly and collar preview](Volcano-V1.jpg) · [Three-piece STEP assembly](Volcano-V1.step)
