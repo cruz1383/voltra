@@ -1,12 +1,16 @@
 # Printable design trials
 
-## VOLTRA 1 Mountain Peak V1 — CAD review
+## VOLTRA 1 Mountain Peak V1 — three-piece print plate
+
+[Download the smooth halves and Mountain Peak nut together](Mountain-V1-Plate.stl)
+
+STL readback confirmed three closed, consistently wound meshes and 907,680 triangles. Verified 432 peaks. The S2 shell meshes and internal thread coordinates are unchanged. Use mm at 100% in the supplied orientation, with mesh simplification off. Check thread engagement by hand before fitting.
 
 [Same-scale comparison](Mountain-V1.jpg) · [Three-piece assembly STEP](Mountain-V1.step)
 
 Fine camera-lens-style knurl with six staggered rows of 72 solid peaks and smooth edge bands. Approximately 0.47 mm nominal relief on a 9.5 mm wide collar. Spacing and relief are design choices based on the photo. The smooth L3.3 shell halves and female thread surface are unchanged. The lower comparison ring is the earlier Volcano V1 and is excluded from the STEP.
 
-Reopened as three valid CAD solids. Physical grip, printed detail and fit are untested. This review leaves the existing STL options and Volcano V1 available.
+Reopened as three valid CAD solids. Physical grip, printed detail and fit are untested. This alternative leaves the existing STL options and Volcano V1 available.
 
 ## VOLTRA 1 volcano knurl V1 CAD review
 
